@@ -105,14 +105,14 @@ show_session_menu() {
     local ico_logout=$'\uf08b'
     local ico_suspend=$'\uf186'
     local ico_reboot=$'\uf021'
-    local ico_shutdown=$'\uf011'
+    local ico_poweroff=$'\uf011'
 
     local -a options=(
         "$ico_lock Lock"
         "$ico_logout Logout"
         "$ico_suspend Suspend"
         "$ico_reboot Reboot"
-        "$ico_shutdown Shutdown"
+        "$ico_poweroff Poweroff"
     )
 
     # rofi reads the options from stdin and prints the selected one to stdout
@@ -122,10 +122,10 @@ show_session_menu() {
 
     case "${choice##* }" in
         Lock)     hyprlock ;;
-        Logout)   hyprctl dispatch exit ;;
+        Logout)   hyprshutdown ;;
         Suspend)  systemctl suspend ;;
         Reboot)   systemctl reboot ;;
-        Shutdown) systemctl poweroff ;;
+        Poweroff) systemctl poweroff ;;
         *)        return 0 ;;
     esac
 }
