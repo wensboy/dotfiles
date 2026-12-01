@@ -3,8 +3,13 @@
 #network,
 #bluetooth,
 #pulseaudio,
-#battery {
+#battery,
+#custom-power {
   border-left: 1px solid @divider;
+}
+
+#custom-power {
+  color: @color1;
 }
 
 #tray > .passive {

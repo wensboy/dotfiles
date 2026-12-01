@@ -4,7 +4,8 @@
 @define-color cursor      #dcdcdc;
 
 @define-color color0      #0d0d0d;
-@define-color color1      #1a1a1a;
+/* ansi red slot, used by the power button */
+@define-color color1      #d45d5d;
 @define-color color2      #262626;
 @define-color color3      #333333;
 @define-color color4      #4d4d4d;

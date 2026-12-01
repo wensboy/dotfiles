@@ -82,5 +82,19 @@
       "warning": 20,
       "critical": 10
     }
+  },
+  "custom/power": {
+    "format" : " ⏻ ",
+    "tooltip": false,
+    "menu": "on-click",
+    "menu-file": "~/.config/waybar/widgets/power_menu.xml",
+    "menu-actions": {
+      "lock": "hyprlock",
+      "logout": "hyprshutdown",
+      "suspend": "systemctl suspend",
+      "hibernate": "systemctl hibernate",
+      "reboot": "systemctl reboot",
+      "poweroff": "systemctl poweroff"
+    }
   }
 }
